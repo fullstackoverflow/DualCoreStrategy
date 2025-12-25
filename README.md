@@ -11,6 +11,16 @@
 
 </div>
 
+## 🎬 演示
+
+<div align="center">
+
+![Demo](docs/images/demo.gif)
+
+*应用界面演示*
+
+</div>
+
 ---
 
 ## 📋 功能特性
